@@ -45,7 +45,7 @@
 #
 #------------------------------------------------------------------------
 
-cmake_minimum_required(VERSION 3.31)
+cmake_minimum_required(VERSION 4.0...4.5)
 
 if (${USER_MODE})
     message(WARNING "Microcontroller has no User/Supervisor modes. Using privileged mode.")
@@ -204,7 +204,6 @@ target_sources(tool_u PRIVATE
 	${PATH_OSYS}/CLI/console/console.c
 	${PATH_OSYS}/CLI/date/date.c
 	${PATH_OSYS}/CLI/list/list.c
-	${PATH_OSYS}/CLI/memory/memory.c
 	${PATH_OSYS}/CLI/process/process.c
 )
 target_link_libraries(tool_u PUBLIC system_compiler_flags)

@@ -74,10 +74,13 @@
 */
 
 ENTRY(aStart)
+EXTERN(aStart)
 
 MEMORY {
 	prgm_code (rx)	: ORIGIN = 0x2001A800, LENGTH = 17K
 	prgm_data (rwx)	: ORIGIN = 0x2001EC00, LENGTH = 5K
 }
+
+PROVIDE(aStart = ORIGIN(prgm_code));
 
 INCLUDE		application.ld

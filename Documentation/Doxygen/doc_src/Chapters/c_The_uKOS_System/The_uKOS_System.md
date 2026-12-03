@@ -140,6 +140,8 @@ At the heart of this interface is the **console**, which is responsible for **co
 
 The console supports a set of **CLI modules**, each providing a specific command or service. These modules enable interaction with system components, control of application processes, and monitoring of runtime behaviour.
 
+See @ref downloadable_applications for application development and runtime loading with `hexloader`, `sloader` and `run`.
+
 The following is a list of supported CLI modules (non-exhaustive), as µKOS-X is a **modular and extensible system**, allowing new modules to be added as needed to suit specific applications or development requirements.
 
 <div class="full_width_table">
@@ -157,6 +159,7 @@ The following is a list of supported CLI modules (non-exhaustive), as µKOS-X is
 | echo        | Echo from communication manager X to communication manager Y |
 | esp32       | Management of the esp32                                      |
 | fill        | Fill a memory region with a pattern                          |
+| fs          | Management os a small file system (FatFs based)              |
 | gdb         | Interact with GDB                                            |
 | hexloader   | Intel hex format loader                                      |
 | kill        | Force-stop (or kill) a module                                |

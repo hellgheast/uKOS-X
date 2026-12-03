@@ -45,7 +45,7 @@
 #
 #------------------------------------------------------------------------
 
-cmake_minimum_required(VERSION 3.31)
+cmake_minimum_required(VERSION 4.0...4.5)
 
 # uKOS-X CMake module setup
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_SOURCE_DIR}/../../../Mkfiles/cmake")
@@ -184,6 +184,7 @@ target_sources(libx_p PRIVATE
 	${PATH_BASE}/Lib_peripherals/switch/stub_switch.c
 	${PATH_BASE}/Lib_storages/flash/stub_flash.c
 	${PATH_BASE}/Lib_storages/sdcard/stub_sdcard.c
+	${PATH_BASE}/Lib_storages/sdnand/stub_sdnand.c
 	${PATH_COMX}/Lib_generics/asmp/stub_asmp_hsem.c
 )
 target_link_libraries(libx_p PUBLIC system_compiler_flags ${TINYUSB})
@@ -272,6 +273,14 @@ target_sources(tool_u PRIVATE
 	${PATH_OSYS}/CLI/wkspi/wkspi.c
 )
 target_link_libraries(tool_u PUBLIC system_compiler_flags)
+# Command line to manage file system
+target_sources(tool_u PRIVATE
+	${PATH_OSYS}/CLI/fs/fs.c
+)
+target_include_directories(tool_u PUBLIC
+    ${PATH_UKOS}/Third_Parties/FatFs/Construction/System
+    ${PATH_UKOS}/Third_Parties/FatFs/FatFs-current/source
+)
 
 # All library components
 set(UKOS_COMPONENTS rtcb_p kern_p kern_u libx_p libx_u proc_p proc_u tool_u ${TINYUSB})
@@ -280,7 +289,7 @@ set(UKOS_COMPONENTS rtcb_p kern_p kern_u libx_p libx_u proc_p proc_u tool_u ${TI
 add_MicroPython()
 add_LVGL(DISPLAY WKS43WV067_5_Inches)
 target_include_directories(proc_u PRIVATE ${LVGL_INCLUDE_DIRECTORIES})
-add_FatFs(STORAGE sdcard_sdnand_flash)
+add_FatFs()
 
 # System configuration flags
 

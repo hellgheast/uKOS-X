@@ -91,8 +91,9 @@ FAMILY					=  h7
 SPEED					=  FS
 PROFILE					=  cdc_cdc
 
-STORAGE					=  sdcard_sdnand_flash
-PATH_LIB_FATFS			=  $(PATH_UKOS)/Third_Parties/FatFs/Library/$(CORE)/$(STORAGE)
+PATH_INCLUDES			+= -I$(PATH_UKOS)/Third_Parties/FatFs/Construction/System
+PATH_INCLUDES			+= -I$(PATH_UKOS)/Third_Parties/FatFs/FatFs-current/source
+PATH_LIB_FATFS			=  $(PATH_UKOS)/Third_Parties/FatFs/Library/$(CORE)
 FATFS					=  libFatFs
 
 PATH_INCLUDES			+= -I$(PATH_UKOS)/Third_Parties/TinyUSB/Construction/Interface/Includes/mcu/$(PROVIDER)
@@ -324,6 +325,7 @@ CLI_U			+= $(PATH_OSYS)/CLI/dumplog/dumplog.c
 CLI_U			+= $(PATH_OSYS)/CLI/dumptrace/dumptrace.c
 CLI_U			+= $(PATH_OSYS)/CLI/echo/echo.c
 CLI_U			+= $(PATH_OSYS)/CLI/fill/fill.c
+CLI_U			+= $(PATH_OSYS)/CLI/fs/fs.c
 CLI_U			+= $(PATH_OSYS)/CLI/hexloader/hexloader.c
 CLI_U			+= $(PATH_OSYS)/CLI/kill/kill.c
 CLI_U			+= $(PATH_OSYS)/CLI/list/list.c

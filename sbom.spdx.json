@@ -2,8 +2,8 @@
   "spdxVersion": "SPDX-2.3",
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "uKOS-X SBOM (0.6.14)",
-  "documentNamespace": "https://github.com/Edo-Franzi/uKOS-X/spdx/sbom-0.6.14-2026-11-06",
+  "name": "uKOS-X SBOM (0.6.25)",
+  "documentNamespace": "https://github.com/Edo-Franzi/uKOS-X/spdx/sbom-0.6.25-2026-11-30",
   "creationInfo": {
     "created": "2026-02-11T00:00:00Z",
     "creators": [
@@ -27,7 +27,7 @@
     {
       "name": "uKOS-X",
       "SPDXID": "SPDXRef-Package-uKOS-X",
-      "versionInfo": "0.6.14",
+      "versionInfo": "0.6.25",
       "downloadLocation": "https://github.com/Edo-Franzi/uKOS-X",
       "filesAnalyzed": false,
       "licenseDeclared": "MIT",
@@ -37,7 +37,7 @@
       "externalRefs": [
         {
           "referenceType": "purl",
-          "referenceLocator": "pkg:github/Edo-Franzi/uKOS-X@0.6.14",
+          "referenceLocator": "pkg:github/Edo-Franzi/uKOS-X@0.6.25",
           "referenceCategory": "PACKAGE-MANAGER"
         }
       ]
@@ -63,7 +63,7 @@
     {
       "name": "decnumber",
       "SPDXID": "SPDXRef-Package-decnumber",
-      "versionInfo": "3.68 commit f8d97fc",
+      "versionInfo": "3.68 commit c9941e5",
       "downloadLocation": "https://github.com/raitechnology/libdecnumber.git",
       "filesAnalyzed": false,
       "licenseDeclared": "LicenseRef-decnumber",
@@ -73,7 +73,7 @@
       "externalRefs": [
         {
           "referenceType": "purl",
-          "referenceLocator": "pkg:github/raitechnology/libdecnumber@f8d97fc",
+          "referenceLocator": "pkg:github/raitechnology/libdecnumber@c9941e5",
           "referenceCategory": "PACKAGE-MANAGER"
         }
       ]
@@ -99,7 +99,7 @@
     {
       "name": "esp-idf",
       "SPDXID": "SPDXRef-Package-esp-idf",
-      "versionInfo": "6.1",
+      "versionInfo": "6.1.1",
       "downloadLocation": "https://github.com/espressif/esp-idf.git",
       "filesAnalyzed": false,
       "licenseDeclared": "Apache-2.0",
@@ -109,7 +109,7 @@
       "externalRefs": [
         {
           "referenceType": "purl",
-          "referenceLocator": "pkg:github/espressif/esp-idf@v6.1",
+          "referenceLocator": "pkg:github/espressif/esp-idf@v6.1.1",
           "referenceCategory": "PACKAGE-MANAGER"
         }
       ]
@@ -189,7 +189,7 @@
     {
       "name": "tflite-micro",
       "SPDXID": "SPDXRef-Package-TFLiteMicro",
-      "versionInfo": "commit f157c0d",
+      "versionInfo": "commit 8efacb0",
       "downloadLocation": "https://github.com/tensorflow/tflite-micro.git",
       "filesAnalyzed": false,
       "licenseDeclared": "Apache-2.0",
@@ -199,7 +199,7 @@
       "externalRefs": [
         {
           "referenceType": "purl",
-          "referenceLocator": "pkg:github/tensorflow/tflite-micro@f157c0d",
+          "referenceLocator": "pkg:github/tensorflow/tflite-micro@8efacb0",
           "referenceCategory": "PACKAGE-MANAGER"
         }
       ]
@@ -207,7 +207,7 @@
     {
       "name": "TinyUSB",
       "SPDXID": "SPDXRef-Package-TinyUSB",
-      "versionInfo": "0.21.0 commit c0d04a7",
+      "versionInfo": "0.21.0 commit befe85e",
       "downloadLocation": "https://github.com/hathach/tinyusb.git",
       "filesAnalyzed": false,
       "licenseDeclared": "MIT",
